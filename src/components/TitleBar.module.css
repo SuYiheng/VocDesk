@@ -1,0 +1,111 @@
+.bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 40px;
+  padding: 0 8px 0 12px;
+  flex-shrink: 0;
+  background: var(--glass-panel-bg, rgba(10, 12, 26, 0.55));
+  backdrop-filter: blur(var(--glass-panel-blur, 14px));
+  -webkit-backdrop-filter: blur(var(--glass-panel-blur, 14px));
+  border-bottom: 1px solid var(--glass-panel-border, rgba(255, 255, 255, 0.1));
+  box-shadow: 0 1px 10px rgba(0, 0, 0, 0.12);
+}
+
+.drag {
+  position: absolute;
+  inset: 0;
+  -webkit-app-region: drag;
+  z-index: 0;
+}
+
+.left,
+.actions {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  -webkit-app-region: no-drag;
+}
+
+.logo {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  letter-spacing: 0.02em;
+}
+
+.tabs {
+  display: flex;
+  gap: 4px;
+  margin-left: 4px;
+}
+
+.tab,
+.tabActive {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  transition: background 0.15s;
+}
+
+.tab {
+  color: var(--text-muted);
+}
+.tab:hover {
+  background: var(--glass);
+  color: var(--text-secondary);
+}
+
+.tabActive {
+  background: rgba(108, 158, 255, 0.2);
+  color: var(--accent);
+}
+
+.badge {
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  border-radius: 8px;
+  background: var(--danger);
+  color: #fff;
+  font-size: 10px;
+  line-height: 16px;
+  text-align: center;
+}
+
+.vocabBadge {
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  border-radius: 8px;
+  background: rgba(108, 158, 255, 0.35);
+  color: var(--accent);
+  font-size: 10px;
+  line-height: 16px;
+  text-align: center;
+}
+
+.iconBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  color: var(--text-secondary);
+  transition: background 0.15s, color 0.15s;
+}
+.iconBtn:hover {
+  background: var(--glass);
+  color: var(--text-primary);
+}
+.closeBtn:hover {
+  background: rgba(255, 80, 80, 0.25);
+  color: #ff8080;
+}
